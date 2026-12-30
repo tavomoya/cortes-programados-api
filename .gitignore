@@ -26,3 +26,9 @@
 ### VisualStudioCode Patch ###
 # Ignore all local history of files
 .history
+
+### Local data ###
+*.db
+*.db-shm
+*.db-wal
+/cortes-programados-api
